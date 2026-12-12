@@ -4,8 +4,6 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=560&lines=Building+scalable+web+apps+%F0%9F%9A%80;Shipping+KL+Eats+to+real+users+%F0%9F%8D%94;2+Patents+Filed+%F0%9F%94%AC;FOSS+Contributor+%7C+Wikipedia+%C2%B7+OSM)](https://git.io/typing-svg)
-
 <br/>
 
 <a href="https://bsurajpatra.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-bsurajpatra.vercel.app-6366f1?style=flat-square&labelColor=0f172a" /></a>
